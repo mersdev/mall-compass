@@ -1,0 +1,7 @@
+{
+  "name": "MallCompass",
+  "description": "An intelligent parking assistant that remembers your spot and guides you back using AI and floor plan knowledge.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
